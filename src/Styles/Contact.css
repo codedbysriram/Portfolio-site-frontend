@@ -1,0 +1,139 @@
+/* Base Styling */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to bottom right, #0f172a, #1e293b);
+  color: #f1f5f9;
+  overflow-x: hidden;
+}
+
+/* Contact Container */
+.contact-container {
+  max-width: 720px;
+  margin: 5rem auto;
+  padding: 3rem 2rem;
+  background: linear-gradient(145deg, #0f172a, #1e293b);
+  border-radius: 1.2rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+/* Heading */
+.contact-container h2 {
+  font-size: 2.6rem;
+  color: #22d3ee;
+  text-align: center;
+  margin-bottom: 2rem;
+  letter-spacing: 1.2px;
+  position: relative;
+}
+
+.contact-container h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #67e8f9;
+  margin: 0.75rem auto 0;
+  border-radius: 8px;
+}
+
+/* Form Layout */
+.contact-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Inputs & Textarea */
+.contact-container input,
+.contact-container textarea {
+  padding: 1rem 1.25rem;
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.8rem;
+  font-size: 1rem;
+  color: #f8fafc;
+  transition: all 0.3s ease;
+}
+
+.contact-container input::placeholder,
+.contact-container textarea::placeholder {
+  color: #94a3b8;
+}
+
+.contact-container input:focus,
+.contact-container textarea:focus {
+  outline: none;
+  background: rgba(15, 23, 42, 1);
+  border-color: #22d3ee;
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.25);
+}
+
+/* Submit Button */
+.contact-container button {
+  background: linear-gradient(to right, #22d3ee, #0ea5e9);
+  color: #0f172a;
+  font-weight: 600;
+  font-size: 1.05rem;
+  padding: 0.9rem 1.5rem;
+  border: none;
+  border-radius: 0.8rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(14, 165, 233, 0.3);
+}
+
+.contact-container button:hover {
+  background: linear-gradient(to right, #0ea5e9, #06b6d4);
+  transform: translateY(-2px) scale(1.03);
+}
+
+/* Status Message */
+.status {
+  margin-top: 1.8rem;
+  text-align: center;
+  font-size: 1rem;
+  color: #cbd5e1;
+  font-weight: 500;
+}
+
+/* ========================= */
+/* ✅ Responsive Queries */
+/* ========================= */
+@media (max-width: 992px) {
+  .contact-container {
+    padding: 2.5rem 1.5rem;
+    margin: 3.5rem 1rem;
+  }
+
+  .contact-container h2 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .contact-container {
+    padding: 2rem 1rem;
+  }
+
+  .contact-container h2 {
+    font-size: 1.8rem;
+  }
+
+  .contact-container input,
+  .contact-container textarea {
+    font-size: 0.95rem;
+    padding: 0.85rem 1rem;
+  }
+
+  .contact-container button {
+    font-size: 0.95rem;
+    padding: 0.8rem 1.2rem;
+  }
+
+  .status {
+    font-size: 0.9rem;
+  }
+}
